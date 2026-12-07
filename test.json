@@ -1,0 +1,7 @@
+{
+    "root": "project",
+    "config": [
+        "port": 7000,
+        "host": "localhost",
+    ],
+}
